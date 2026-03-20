@@ -1,9 +1,9 @@
-# 🚀 GigShield AI  
+# GigShield AI  
 ### Parametric Income Protection for India's Delivery Partners
 
 
 
-## 🧠 Problem Statement
+## Problem Statement
 
 India’s gig economy delivery partners (Zomato, Swiggy, Zepto, etc.) frequently lose **20–30% of their monthly income** due to uncontrollable external disruptions such as extreme weather, pollution, or sudden social closures.
 
@@ -26,7 +26,7 @@ We focus on:
 - Need **fast, automated payouts**
 
 
-## 🎯 Core Mission
+## Core Mission
 
 To eliminate **income loss caused by uncontrollable external disruptions** by providing:
 
@@ -36,7 +36,7 @@ To eliminate **income loss caused by uncontrollable external disruptions** by pr
 
 
 
-## ⚠️ Constraints (Strictly Followed)
+## Constraints (Strictly Followed)
 
 - ✅ Covers **LOSS OF INCOME ONLY**
 - ❌ No health insurance
@@ -55,9 +55,9 @@ We chose a **Mobile-first application (React Native)** because:
 
 
 
-## ⚙️ Application Workflow
+## Application Workflow
 
-### 🧩 Step-by-Step Flow
+### Step-by-Step Flow
 
 1. **User Registration**
    - Delivery partner signs up
@@ -110,7 +110,7 @@ A Zepto partner cannot access pickup zones due to sudden local strike.
 Gig workers operate on a **weekly earning cycle**, so insurance must align with their cash flow.
 
 
-### 🧮 Dynamic Premium Calculation
+###  Dynamic Premium Calculation
 
 Base Premium: ₹50/week
 
@@ -123,20 +123,20 @@ Adjustments:
 
 
 
-### 🧠 AI-Based Pricing
+### AI-Based Pricing
 - Uses historical weather + disruption data
 - Adjusts pricing dynamically per location
 
 
 
-## ⚡ Parametric Triggers
+## Parametric Triggers
 
-### 🌍 Environmental Triggers
+### Environmental Triggers
 - Rainfall > 20mm/hr  
 - AQI > 300  
 - Temperature > 45°C  
 
-### 🏙️ Social/Operational Triggers
+### Social/Operational Triggers
 - Curfew / lockdown  
 - Local strikes  
 - Platform outage  
@@ -145,7 +145,7 @@ Adjustments:
 Only triggers that **cause income loss** are considered.
 
 
-## 🤖 AI/ML Integration
+## AI/ML Integration
 
 ### 1. Risk Assessment
 - Predicts high-risk zones
@@ -160,7 +160,7 @@ Only triggers that **cause income loss** are considered.
 - Prevents GPS spoofing
 
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 ### Frontend
 - React Native (Mobile App)
@@ -194,21 +194,21 @@ Only triggers that **cause income loss** are considered.
 
 
 
-## 📈 Analytics Dashboard
+## Analytics Dashboard
 
-### 👤 For Workers
+###  For Workers
 - Earnings protected  
 - Active coverage  
 - Claim history  
 
-### 🏢 For Admin
+### For Admin
 - Risk distribution  
 - Claim patterns  
 - Loss ratios  
 - Predictive insights  
 
 
-## 🗺️ Development Plan
+## Development Plan
 
 ### Phase 1 (Current)
 - Idea design  
@@ -226,7 +226,7 @@ Only triggers that **cause income loss** are considered.
 - Payment simulation  
 
 
-## 👥 Team Details
+## Team Details
 
 - Team Name: (Your Team Name)
 - Members:
@@ -235,9 +235,10 @@ Only triggers that **cause income loss** are considered.
   - Vani Jaiswal [RA2311003012069]
   - Ankit Jain H [RA2311003012349]
 
+## Video link
+   https://youtu.be/474cm5CG8xw
 
-
-## 💡 Innovation Highlights
+## Innovation Highlights
 
 - Zero-touch claim system (no manual filing)
 - Hyper-local AI-based pricing
@@ -245,7 +246,7 @@ Only triggers that **cause income loss** are considered.
 - Built specifically for Indian gig economy
 
 
-## 🏁 Conclusion
+## Conclusion
 
 GigShield AI transforms traditional insurance into a **real-time, automated safety net** for delivery partners, ensuring:
 
