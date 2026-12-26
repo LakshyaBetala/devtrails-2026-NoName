@@ -3,6 +3,8 @@
 
 
 
+**On this page** · [Problem Statement](#problem-statement) · [Persona Focus](#-persona-focus) · [Core Mission](#core-mission) · [Constraints (Strictly Followed)](#constraints-strictly-followed) · [Platform Choice](#-platform-choice)
+
 ## Problem Statement
 
 India’s gig economy delivery partners (Zomato, Swiggy, Zepto, etc.) frequently lose **20–30% of their monthly income** due to uncontrollable external disruptions such as extreme weather, pollution, or sudden social closures.
